@@ -13,6 +13,8 @@ runs your checks**, then opens a PR or auto-merges. Every session starts from a 
 context; all state lives in **files and git**, so a run is disposable and crash-safe: kill it
 mid-flight and re-run, and it recovers from the files alone.
 
+For the workflow that led to this tool, read [Vibe Coding with Guardrails](https://christurgeon.com/blog/vibe-coding-with-guardrails#letting-the-loop-run-itself).
+
 <!-- Demo: a real autobuild run fanning out across worktrees and draining the backlog.
      Recorded token-free against the repo's stub agent (real orchestration, canned edits). -->
 ![autobuild draining a backlog in parallel worktrees](docs/demo.gif)
